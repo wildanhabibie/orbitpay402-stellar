@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-12-26T13:19:51.737Z",
+  "network": "Stellar Testnet (Test SDF Network ; September 2015)",
+  "merchantPublicKey": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+  "agentPublicKey": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+  "merchantExplorerUrl": "https://stellar.expert/explorer/testnet/account/GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+  "agentExplorerUrl": "https://stellar.expert/explorer/testnet/account/GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+  "totalPaidXlm": "0.5000000",
+  "replayTest": {
+    "attemptedTxHash": "b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e",
+    "httpStatus": 409,
+    "error": "Replay Rejected",
+    "blocked": true
+  },
+  "receipts": [
+    {
+      "endpoint": "/api/v1/oracle/xlm-signal",
+      "priceXlm": "0.2500000",
+      "memo": "x402:aa4d3605274e3236",
+      "txHash": "b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e",
+      "ledger": 6453504,
+      "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+      "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e",
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e",
+      "responsePreview": {
+        "signal": "BULLISH_MEAN_REVERSION",
+        "pair": "XLM/USDC",
+        "confidence": 0.87,
+        "spreadBps": 4.2,
+        "settlementSeconds": 5,
+        "receipt": {
+          "valid": true,
+          "txHash": "b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e",
+          "ledger": 6453504,
+          "createdAt": "2026-12-26T13:19:40Z",
+          "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+          "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+          "amountXlm": "0.2500000",
+          "memo": "x402:aa4d3605274e3236",
+          "explorerUrl": "https://stellar.expert/explorer/testnet/tx/b2377eba3c411e4897c3053914a744141c39d2d710ed6e5aad13849686eaf20e"
+        }
+      },
+      "settledAt": "2026-12-26T13:19:42.173Z"
+    },
+    {
+      "endpoint": "/api/v1/audit/memo-check",
+      "priceXlm": "0.1500000",
+      "memo": "x402:e0011da4ff10bfc9",
+      "txHash": "e455c4a1bdf91c363e6d6bca4b663130fbc0834d1bf22f497c2316a1a823e67a",
+      "ledger": 6453505,
+      "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+      "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/e455c4a1bdf91c363e6d6bca4b663130fbc0834d1bf22f497c2316a1a823e67a",
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/e455c4a1bdf91c363e6d6bca4b663130fbc0834d1bf22f497c2316a1a823e67a",
+      "responsePreview": {
+        "compliant": true,
+        "replayProtected": true,
+        "memoFormatValid": true,
+        "riskScore": 4,
+        "receipt": {
+          "valid": true,
+          "txHash": "e455c4a1bdf91c363e6d6bca4b663130fbc0834d1bf22f497c2316a1a823e67a",
+          "ledger": 6453505,
+          "createdAt": "2026-12-26T13:19:45Z",
+          "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+          "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+          "amountXlm": "0.1500000",
+          "memo": "x402:e0011da4ff10bfc9",
+          "explorerUrl": "https://stellar.expert/explorer/testnet/tx/e455c4a1bdf91c363e6d6bca4b663130fbc0834d1bf22f497c2316a1a823e67a"
+        }
+      },
+      "settledAt": "2026-12-26T13:19:46.301Z"
+    },
+    {
+      "endpoint": "/api/v1/agent/summarize-tx",
+      "priceXlm": "0.1000000",
+      "memo": "x402:858e123f14759526",
+      "txHash": "354fb57c9e71e8ec9c9e056d5d95089c654711dc24e66834088d1ec477bc0b07",
+      "ledger": 6453506,
+      "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+      "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/354fb57c9e71e8ec9c9e056d5d95089c654711dc24e66834088d1ec477bc0b07",
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/354fb57c9e71e8ec9c9e056d5d95089c654711dc24e66834088d1ec477bc0b07",
+      "responsePreview": {
+        "summary": "Verified Stellar Testnet settlement of 0.1000000 XLM on ledger #6453506",
+        "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+        "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+        "receipt": {
+          "valid": true,
+          "txHash": "354fb57c9e71e8ec9c9e056d5d95089c654711dc24e66834088d1ec477bc0b07",
+          "ledger": 6453506,
+          "createdAt": "2026-12-26T13:19:50Z",
+          "payer": "GDWVZC4CDZPOON3O4WW76N2KKF4JRCACJO6RO3WN2VTM6KQAZ3ELYIK5",
+          "payTo": "GD2LFYSKKUJGT2TAKQSRAK47ODWWR7VEFVTOULQHC6ZW3WM4B74YLD7U",
+          "amountXlm": "0.1000000",
+          "memo": "x402:858e123f14759526",
+          "explorerUrl": "https://stellar.expert/explorer/testnet/tx/354fb57c9e71e8ec9c9e056d5d95089c654711dc24e66834088d1ec477bc0b07"
+        }
+      },
+      "settledAt": "2026-12-26T13:19:51.734Z"
+    }
+  ]
+}

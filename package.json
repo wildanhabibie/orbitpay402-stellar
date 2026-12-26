@@ -1,0 +1,15 @@
+{
+  "name": "orbitpay402-stellar",
+  "version": "1.0.0",
+  "description": "OrbitPay402: Autonomous AI Agent HTTP 402 (x402) pay-per-call micropayments verified live on Stellar Testnet (Stellar Hacks: Full Orbit 2026)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "demo:testnet": "node src/run-testnet-demo.mjs",
+    "test": "node --test tests/orbitpay402.test.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.1.0"
+  },
+  "license": "MIT"
+}

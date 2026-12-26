@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrbitPay402 — Autonomous AI Agent x402 Payments on Stellar Testnet</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #16213a;
+      --border: #253459;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --gold: #facc15;
+      --cyan: #22d3ee;
+      --green: #10b981;
+      --purple: #a78bfa;
+      --red: #f87171;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: radial-gradient(circle at top left, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 18px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px;
+      border-radius: 999px; background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.4); color: var(--cyan); margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 6px; font-size: clamp(24px, 4vw, 34px); letter-spacing: -0.02em; }
+    .sub { margin: 0; color: var(--muted); max-width: 680px; font-size: 15px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: flex-start; }
+    .btn {
+      text-decoration: none; color: var(--text); background: var(--surface-2);
+      border: 1px solid var(--border); padding: 9px 14px; border-radius: 10px;
+      font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--cyan); }
+    .btn.primary { background: linear-gradient(135deg, #0ea5e9, #6366f1); border-color: transparent; }
+
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 15px; }
+    .kpi-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .kpi-val { font-size: 22px; font-weight: 700; margin: 5px 0 3px; font-family: var(--mono); color: var(--cyan); }
+    .kpi-sub { font-size: 12px; color: var(--muted); word-break: break-all; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 18px; }
+    .card h2 { margin: 0 0 12px; font-size: 16px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .flow {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;
+    }
+    .step {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; font-size: 13px;
+    }
+    .step strong { color: var(--gold); display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 12px; }
+
+    .receipt {
+      background: var(--surface-2); border: 1px solid var(--border); border-left: 4px solid var(--green);
+      border-radius: 12px; padding: 14px; margin-bottom: 12px;
+    }
+    .receipt-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .ep { font-family: var(--mono); font-weight: 700; color: var(--cyan); font-size: 14px; }
+    .pill {
+      font-family: var(--mono); font-size: 11px; padding: 3px 8px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4);
+    }
+    .meta { font-family: var(--mono); font-size: 12px; color: var(--muted); word-break: break-all; margin: 4px 0; }
+    .verify-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+    .verify-out {
+      margin-top: 8px; padding: 10px; border-radius: 8px; background: #070b14;
+      border: 1px solid var(--border); font-family: var(--mono); font-size: 12px;
+      white-space: pre-wrap; display: none;
+    }
+    .input-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+    input {
+      flex: 1; min-width: 240px; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: #070b14; color: var(--text);
+      font-family: var(--mono); font-size: 13px;
+    }
+    a { color: #7dd3fc; }
+    footer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="badge">Stellar Hacks: Full Orbit 2026 · x402 Autonomous Agent Payments · Real Stellar Testnet</div>
+        <h1>OrbitPay402 — AI Agent Pay-Per-Call on Stellar Testnet</h1>
+        <p class="sub">
+          Autonomous HTTP <code>402 Payment Required</code> micropayments settled natively on <strong>Stellar Testnet</strong> in ~5 seconds,
+          verified live against <strong>Horizon RPC</strong> with cryptographic memo binding and single-use replay protection.
+        </p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/wildanhabibie/orbitpay402-stellar" target="_blank" rel="noopener">GitHub Source (MIT)</a>
+        <a class="btn" href="./testnet-receipts.json" target="_blank" rel="noopener">Raw Testnet Receipts JSON</a>
+      </div>
+    </header>
+
+    <section class="kpis" id="kpis"></section>
+
+    <section class="card">
+      <h2><span>How the x402 Stellar Agent Protocol Works</span><span class="pill">Zero API Keys · Pure XLM Settlement</span></h2>
+      <div class="flow">
+        <div class="step"><strong>1. HTTP 402 Challenge</strong>Agent calls a metered AI tool. Server returns <code>402 Payment Required</code> with exact XLM amount, Merchant address, and unique <code>x402:&lt;nonce&gt;</code> memo.</div>
+        <div class="step"><strong>2. Autonomous Sign</strong>Agent wallet builds, signs, and submits a native XLM payment transaction on Stellar Testnet with the exact challenge memo.</div>
+        <div class="step"><strong>3. Horizon RPC Verify</strong>Agent retries with <code>X-Payment-Tx</code>. Server checks Horizon <code>/transactions/:hash</code> + <code>/operations</code> to confirm settlement.</div>
+        <div class="step"><strong>4. Replay Blocked (409)</strong>Each settled <code>txHash</code> is burned after 1 use. Replaying the same transaction hash immediately returns <code>HTTP 409 Conflict</code>.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>Verified On-Chain Stellar Testnet x402 Receipts</span>
+        <span class="pill" id="replay-badge">Replay Guard: Checking...</span>
+      </h2>
+      <div id="receipts">Loading real Stellar Testnet receipts...</div>
+    </section>
+
+    <section class="card">
+      <h2><span>Live Browser Verifier (Direct Stellar Horizon Testnet RPC)</span></h2>
+      <p style="margin:0 0 8px; font-size:13px; color:var(--muted);">
+        Paste any Stellar Testnet <code>txHash</code> below (or click <strong>Verify Live on Horizon</strong> on any receipt above) to verify it directly from your browser against <code>https://horizon-testnet.stellar.org</code>:
+      </p>
+      <div class="input-row">
+        <input id="custom-hash" type="text" placeholder="Enter 64-char Stellar Testnet txHash..." />
+        <button class="btn primary" onclick="verifyCustom()">Verify Live on Horizon RPC</button>
+      </div>
+      <div class="verify-out" id="custom-out"></div>
+    </section>
+
+    <footer>
+      Built by Muhammad Wildan Habibie (<a href="https://github.com/wildanhabibie/orbitpay402-stellar">wildanhabibie/orbitpay402-stellar</a>) · MIT License · Powered by <code>@stellar/stellar-sdk</code> on Stellar Testnet
+    </footer>
+  </div>
+
+  <script>
+    async function verifyHashOnHorizon(txHash, outEl) {
+      outEl.style.display = "block";
+      outEl.textContent = "Querying https://horizon-testnet.stellar.org/transactions/" + txHash + " ...";
+      try {
+        const [txRes, opsRes] = await Promise.all([
+          fetch(`https://horizon-testnet.stellar.org/transactions/${encodeURIComponent(txHash)}`),
+          fetch(`https://horizon-testnet.stellar.org/transactions/${encodeURIComponent(txHash)}/operations`),
+        ]);
+        if (!txRes.ok) {
+          outEl.textContent = `❌ Horizon returned HTTP ${txRes.status}`;
+          return;
+        }
+        const tx = await txRes.json();
+        const ops = await opsRes.json();
+        const pay = (ops._embedded?.records || []).find(o => o.type === "payment");
+        outEl.textContent =
+          `✅ LIVE HORIZON TESTNET VERIFIED\n` +
+          `Hash:       ${tx.hash}\n` +
+          `Ledger:     #${tx.ledger} (${tx.created_at})\n` +
+          `Successful: ${tx.successful}\n` +
+          `Memo:       ${tx.memo || "(none)"}\n` +
+          (pay ? `Payment:    ${pay.amount} XLM\nFrom:       ${pay.from}\nTo:         ${pay.to}` : "");
+      } catch (e) {
+        outEl.textContent = "❌ Error querying Horizon: " + e.message;
+      }
+    }
+
+    function verifyCustom() {
+      const h = document.getElementById("custom-hash").value.trim();
+      if (!h) return;
+      verifyHashOnHorizon(h, document.getElementById("custom-out"));
+    }
+
+    async function loadReceipts() {
+      const res = await fetch("./testnet-receipts.json");
+      const data = await res.json();
+
+      document.getElementById("kpis").innerHTML = `
+        <div class="kpi"><div class="kpi-label">Settled x402 Calls</div><div class="kpi-val">${data.receipts.length} / ${data.receipts.length}</div><div class="kpi-sub">Real Stellar Testnet transactions</div></div>
+        <div class="kpi"><div class="kpi-label">Total Paid (XLM)</div><div class="kpi-val">${Number(data.totalPaidXlm).toFixed(2)} XLM</div><div class="kpi-sub">Across 3 metered AI endpoints</div></div>
+        <div class="kpi"><div class="kpi-label">Replay Attack Guard</div><div class="kpi-val">HTTP ${data.replayTest?.httpStatus || 409}</div><div class="kpi-sub">${data.replayTest?.blocked ? "Duplicate txHash blocked" : "Check test"}</div></div>
+        <div class="kpi"><div class="kpi-label">Merchant Account</div><div class="kpi-val" style="font-size:13px;"><a href="${data.merchantExplorerUrl}" target="_blank">${data.merchantPublicKey.slice(0, 12)}…</a></div><div class="kpi-sub">Agent: <a href="${data.agentExplorerUrl}" target="_blank">${data.agentPublicKey.slice(0, 12)}…</a></div></div>
+      `;
+
+      document.getElementById("replay-badge").textContent =
+        data.replayTest?.blocked ? "Replay Guard: HTTP 409 Verified ✓" : "Replay Guard: Active";
+
+      if (data.receipts[0]) {
+        document.getElementById("custom-hash").value = data.receipts[0].txHash;
+      }
+
+      document.getElementById("receipts").innerHTML = data.receipts.map((r, idx) => `
+        <div class="receipt">
+          <div class="receipt-top">
+            <span class="ep">${r.endpoint}</span>
+            <span class="pill">SETTLED · ${Number(r.priceXlm).toFixed(2)} XLM · Ledger #${r.ledger}</span>
+          </div>
+          <div class="meta"><strong>txHash:</strong> ${r.txHash}</div>
+          <div class="meta"><strong>Memo:</strong> ${r.memo}</div>
+          <div class="verify-row">
+            <button class="btn primary" onclick="verifyHashOnHorizon('${r.txHash}', document.getElementById('v-${idx}'))">Verify Live on Horizon RPC</button>
+            <a class="btn" href="${r.explorerUrl}" target="_blank" rel="noopener">View on Stellar Expert ↗</a>
+            <a class="btn" href="${r.horizonUrl}" target="_blank" rel="noopener">Horizon JSON ↗</a>
+          </div>
+          <div class="verify-out" id="v-${idx}"></div>
+        </div>
+      `).join("");
+    }
+
+    loadReceipts().catch(err => {
+      document.getElementById("receipts").textContent = "Failed to load testnet-receipts.json: " + err.message;
+    });
+  </script>
+</body>
+</html>
